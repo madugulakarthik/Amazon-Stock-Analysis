@@ -2,14 +2,17 @@
 
 ## 📌 Project Overview
 
-This project analyzes Amazon stock data using Excel and Tableau to understand trends, volatility, and trading activity.
+This project analyzes Amazon stock data from 2000 to 2025 using Excel and Tableau to identify long-term trends, volatility patterns, and trading behavior.
+
+The goal is to derive meaningful insights from historical stock data through data cleaning, analysis, and interactive visualization.
 
 ---
 
 ## 🛠️ Tools Used
 
-* Microsoft Excel
-* Tableau Public
+* Microsoft Excel (Data Cleaning & Analysis)
+* Tableau Public (Data Visualization)
+* Built an interactive Tableau dashboard to analyze financial data and support data-driven insights
 
 ---
 
@@ -51,6 +54,17 @@ This project analyzes Amazon stock data using Excel and Tableau to understand tr
 
 ---
 
+## 📂 Dataset Source
+
+The dataset used in this project was obtained from Deep Data Lake.
+
+* Data includes: Open, Close, High, Low, Volume
+* Time period: 2000–2025
+
+The data was cleaned and prepared using Microsoft Excel before visualization in Tableau.
+
+---
+
 ## 📂 Files Included
 
 * Amazon_Stock_Analysis.twbx
@@ -61,7 +75,14 @@ This project analyzes Amazon stock data using Excel and Tableau to understand tr
 
 ## 🚀 How to Use
 
-Download the Tableau file and open it in Tableau Public to explore the dashboard.
+Download the Tableau file and open it in Tableau Public to explore the interactive dashboard.
+
+---
+
+## 🔗 Live Dashboard
+
+https://public.tableau.com/app/profile/madugula.karthik/viz/amazonsalesdata_17736850874040/Dashboard1
+
 
 ---
 
